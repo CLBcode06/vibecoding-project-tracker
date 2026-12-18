@@ -1,5 +1,7 @@
 # Citrus — Milestone 9: Task Context
 
+Developed as part of Cardiff University Managing Change course regarding how AI could be used to program prototypes
+
 React + Vite frontend backed by an Express API and PostgreSQL (Neon) for persistent hosting. SQLite remains supported as a read-only source for the one-time data migration.
 
 ## Run locally
